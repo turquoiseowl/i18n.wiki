@@ -11,7 +11,11 @@ Right-click on your project > Properties > Build Events:
     
 Alternatively, you may choose to install the `i18n.POTGenerator.vsix` Visual Studio extension (2012/2013). This installs an `i18n` button in the Solution Window for manual triggering of PO generation. Note that it is necessary to highlight the project in question within the Solution Window before pressing the button.
 
+![i18n Button](http://i.stack.imgur.com/Ij52X.png)
+
 The PO generator will rip through your source code (as defined by the `i18n.DirectoriesToScan` and `i18n.WhiteList` settings in `web.config`), finding every nugget, and uses this to build a master .POT template file located at `locale/messages.pot`relative to your web application folder. 
+
+![Locales.](http://i.stack.imgur.com/Q4Hv2.png)
 
 After the new template is constructed, any locales that exist inside the `locale` folder (or as defined by the i18n.AvailableLanguages semi-colon-delimited web.config setting) are automatically merged with the template, so that new strings can be flagged for further translation.
 
