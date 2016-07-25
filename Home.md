@@ -21,13 +21,13 @@ i18n itself targets .NET Framework 4, and works with websites and web applicatio
 
 # Installation
 
-In your Web project, open Package Manager Console (View > Other Windows > Package Manager Console) and type:
+In your Web project, open **Package Manager Console** (View > Other Windows > Package Manager Console) and type:
 
 ```
     PM> Install-Package i18N
 ```
 
-This will install i18n in your solution. You can use also the Manage NuGet Packages option to install i18n (right-click on your project > Manage NuGet Packages).
+This will install i18n in your solution. You can use also the **Manage NuGet Packages** option to install i18n (right-click on your project > Manage NuGet Packages).
 
 ## Configuration
 
@@ -112,4 +112,5 @@ public class MvcApplication : System.Web.HttpApplication
         // Change the types of async postback blocks that are localized
         i18n.LocalizedApplication.Current.AsyncPostbackTypesToTranslate = "updatePanel,scriptStartupBlock,pageTitle";
     }
-}```
+}
+```
